@@ -64,13 +64,18 @@ scikit-learn · ONNX
 
 ---
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=tainguyen07&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tainguyen07&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" />
+### 📊 On GitHub
+
+<p align="left">
+  <img src="https://img.shields.io/github/followers/tainguyen07?style=for-the-badge&logo=github&label=Followers&color=6c47ff" />
+  <img src="https://img.shields.io/badge/Building%20since-2017-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CI-passing-brightgreen?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tainguyen07&hide_border=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=tainguyen07&theme=tokyonight&no-frame=true&column=7&margin-w=8" />
+
+<p align="left">
+  <a href="https://github.com/tainguyen07/agent-workflow-mcp"><img src="https://img.shields.io/github/stars/tainguyen07/agent-workflow-mcp?style=flat-square&label=agent-workflow-mcp&color=ee4c2c" /></a>
+  <a href="https://github.com/tainguyen07/rag-doc-qa"><img src="https://img.shields.io/github/stars/tainguyen07/rag-doc-qa?style=flat-square&label=rag-doc-qa&color=ee4c2c" /></a>
+  <a href="https://github.com/tainguyen07/llm-structured-extract"><img src="https://img.shields.io/github/stars/tainguyen07/llm-structured-extract?style=flat-square&label=llm-structured-extract&color=ee4c2c" /></a>
+  <a href="https://github.com/tainguyen07/local-llm-lora"><img src="https://img.shields.io/github/stars/tainguyen07/local-llm-lora?style=flat-square&label=local-llm-lora&color=ee4c2c" /></a>
+  <a href="https://github.com/tainguyen07/llm-eval-harness"><img src="https://img.shields.io/github/stars/tainguyen07/llm-eval-harness?style=flat-square&label=llm-eval-harness&color=ee4c2c" /></a>
 </p>
