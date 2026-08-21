@@ -8,7 +8,10 @@
   <img src="https://img.shields.io/badge/Since-2017-2ea44f?style=flat-square" />
 </p>
 
+<p align="center"><b>📬 Contact</b></p>
 <p align="center">
+  <a href="mailto:nguyenductai.job@gmail.com"><img src="https://img.shields.io/badge/Email-nguyenductai.job@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:hello@hotalab.io"><img src="https://img.shields.io/badge/Work-hello@hotalab.io-6c47ff?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ductai7979/"><img src="https://img.shields.io/badge/LinkedIn-ductai7979-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://hotalab.io"><img src="https://img.shields.io/badge/Website-hotalab.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/company/hotalab/"><img src="https://img.shields.io/badge/HotaLab-Company-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -91,9 +94,10 @@ scikit-learn · ONNX
 
 ### 🤝 Let's connect
 
-Open to LLM / applied-ML collaboration and consulting.
+Open to LLM / applied-ML collaboration and consulting. Reach me at **nguyenductai.job@gmail.com**.
 
 <p align="left">
+  <a href="mailto:nguyenductai.job@gmail.com"><img src="https://img.shields.io/badge/Email-Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ductai7979/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://hotalab.io"><img src="https://img.shields.io/badge/hotalab.io-Visit-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://www.linkedin.com/company/hotalab/"><img src="https://img.shields.io/badge/HotaLab-Follow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
