@@ -8,15 +8,14 @@
   <img src="https://img.shields.io/badge/Since-2017-2ea44f?style=flat-square" />
 </p>
 
-<p align="center"><b>📬 Contact</b></p>
-<p align="center">
-  <a href="mailto:nguyenductai.job@gmail.com"><img src="https://img.shields.io/badge/Email-nguyenductai.job@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="mailto:hello@hotalab.io"><img src="https://img.shields.io/badge/Work-hello@hotalab.io-6c47ff?style=for-the-badge&logo=maildotru&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ductai7979/"><img src="https://img.shields.io/badge/LinkedIn-ductai7979-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://hotalab.io"><img src="https://img.shields.io/badge/Website-hotalab.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/company/hotalab/"><img src="https://img.shields.io/badge/HotaLab-Company-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.facebook.com/m.tabc501"><img src="https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
-</p>
+### 📬 Contact
+
+<a href="mailto:nguyenductai.job@gmail.com"><img src="https://img.shields.io/badge/Email-nguyenductai.job@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a><br/>
+<a href="https://www.linkedin.com/in/ductai7979/"><img src="https://img.shields.io/badge/LinkedIn-ductai7979-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a><br/>
+<a href="https://hotalab.io"><img src="https://img.shields.io/badge/Website-hotalab.io-111111?style=for-the-badge&logo=googlechrome&logoColor=white" /></a><br/>
+<a href="mailto:hello@hotalab.io"><img src="https://img.shields.io/badge/Work%20email-hello@hotalab.io-6c47ff?style=for-the-badge&logo=maildotru&logoColor=white" /></a><br/>
+<a href="https://www.linkedin.com/company/hotalab/"><img src="https://img.shields.io/badge/HotaLab-Company-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a><br/>
+<a href="https://www.facebook.com/m.tabc501"><img src="https://img.shields.io/badge/Facebook-m.tabc501-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 
 ---
 
